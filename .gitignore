@@ -1,0 +1,7 @@
+# Local database credentials & environment files
+config/database.local.php
+.env
+
+# Uploaded user images
+uploads/diary/*
+!uploads/diary/.gitkeep
